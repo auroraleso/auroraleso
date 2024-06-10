@@ -1,4 +1,4 @@
-# Hi there, I'm Aurora Leso👋
+## Hi there, I'm Aurora Leso👋
 
 [![Aurora's LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://it.linkedin.com/in/aurora-leso-53bbb0204)
 [![Aurora's Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/auroraleso)
