@@ -10,7 +10,9 @@ Hello! I'm a Physicist, currently studying Phyisics (Master's degree, Fundamenta
 
 Bachelor's degree in physics ✅ 
 
-Master's degree in Physics, Fundamental Interactions (in progress) 
+Master's degree in Physics, Fundamental Interactions ✅ 
+
+PhD Nuclear Physics (UniFe, LNL) (in progress) 
 <!--
 **auroraleso/auroraleso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
