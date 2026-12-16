@@ -115,8 +115,10 @@ University of Padua — Department of Physics and Astronomy, since November 2026
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/meow-review-dark.svg"/><img src="./assets/meow-review.svg" width="96%" alt="meow-review"/></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/meow-box-dark.svg"/><img src="./assets/meow-box.svg" width="96%" alt="Quantum cat lab mystery box"/></picture>
+
 <details>
-<summary>📦 Observe the cat (quantum experiment)</summary>
+<summary>🔬 Perform a measurement · Open the box</summary>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/meow-quantum-dark.svg"/><img src="./assets/meow-quantum.svg" width="96%" alt="meow-quantum"/></picture>
 
