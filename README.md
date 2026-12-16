@@ -39,12 +39,28 @@
 <a href="https://github.com/auroraleso#contribution-activity"><img src="./assets/contributions-tile.svg" width="48%" alt="Live GitHub contribution activity"/></a>
 </div>
 
-<details>
-<summary><b>Academic journey</b></summary>
+## Academic journey
 
-- PhD in nuclear physics and technologies — University of Ferrara / INFN-LNL (in progress)
-- MSc in Physics, Fundamental Interactions — University of Padua
-- BSc in Physics — University of Padua
+<div align="center">
+<img src="./assets/academic-journey.svg" width="96%" alt="Academic timeline: BSc, MSc and doctoral research"/>
+</div>
+
+<details>
+<summary><b>BSc · Physics</b></summary>
+
+University of Padua — foundations of experimental and theoretical physics.
+
+</details>
+<details>
+<summary><b>MSc · Fundamental Interactions</b></summary>
+
+University of Padua — [Master's thesis and computational research](https://github.com/auroraleso/Master_thesis).
+
+</details>
+<details>
+<summary><b>PhD · Nuclear physics and technologies</b></summary>
+
+University of Ferrara / INFN-LNL — doctoral research on radionuclide dosimetry, radiobiology and Monte Carlo simulations. Degree pending defense.
 
 </details>
 
