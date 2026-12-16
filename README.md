@@ -21,6 +21,8 @@ Nuclear & computational physicist
 > **Currently exploring · Physics meets AI**  
 > Machine learning & nuclear research · Advanced target optimization
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/meow-carlo-dark.svg"/><img src="./assets/meow-carlo.svg" width="96%" alt="meow-carlo"/></picture>
+
 ## Research focus
 
 <div align="center">
@@ -41,6 +43,8 @@ Nuclear & computational physicist
 
 <sub>Illustrative research workflow, not experimental data.</sub>
 
+<sub>Trust the physics. Question the geometry.</sub>
+
 ## Tools of discovery
 
 <div align="center">
@@ -50,6 +54,8 @@ Nuclear & computational physicist
 `Geant4 / Geant4-DNA` · `ROOT` · `LaTeX`
 
 </div>
+
+<sub>Turning caffeine into C++ exceptions.</sub>
 
 ## Research activity
 
@@ -63,6 +69,8 @@ Nuclear & computational physicist
 
 
 
+
+<sub>Not all scientific suffering is tracked by Git.</sub>
 
 ## Academic journey
 
@@ -101,3 +109,17 @@ University of Padua — Department of Physics and Astronomy, since November 2026
 *Curiosity is a scientific instrument.*
 
 </div>
+
+
+---
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/meow-review-dark.svg"/><img src="./assets/meow-review.svg" width="96%" alt="meow-review"/></picture>
+
+<details>
+<summary>📦 Observe the cat (quantum experiment)</summary>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/meow-quantum-dark.svg"/><img src="./assets/meow-quantum.svg" width="96%" alt="meow-quantum"/></picture>
+
+</details>
+
+<sub>More science in the making. Even the cat signed an NDA.</sub>
