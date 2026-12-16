@@ -15,11 +15,23 @@
 
 *More science in the making...*
 
+## Science at a glance
+
+<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-numbers-dark.svg"/><img src="./assets/research-numbers.svg" width="96%" alt="research numbers"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-workflow-dark.svg"/><img src="./assets/research-workflow.svg" width="96%" alt="research workflow"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/next-frontier-dark.svg"/><img src="./assets/next-frontier.svg" width="96%" alt="next frontier"/></picture>
+</div>
+
+<sub>Illustrative research workflow, not experimental data.</sub>
+
 ## Tools of discovery
 
 <div align="center">
 
-`C++` · `Python` · `Geant4` · `ROOT` · `MATLAB` · `Linux` · `LaTeX`
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="35" alt="C++"/> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="35" alt="Python"/> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" width="35" alt="MATLAB"/> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="35" alt="Linux"/>
+
+`Geant4 / Geant4-DNA` · `ROOT` · `LaTeX`
 
 </div>
 
@@ -39,7 +51,7 @@
 ## Academic journey
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/academic-journey-dark.svg"/><img src="./assets/academic-journey.svg" width="96%" alt="Academic timeline: BSc, MSc, doctoral research and current fellowship"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-journey-dark.svg"/><img src="./assets/editorial-journey.svg" width="96%" alt="editorial journey"/></picture>
 </div>
 
 <details>
