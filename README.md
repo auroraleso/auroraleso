@@ -1,39 +1,70 @@
-## Hi there, I'm Aurora Leso👋
+<div align="center">
 
-[![Aurora's LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://it.linkedin.com/in/aurora-leso-53bbb0204)
-[![Aurora's Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/auroraleso)
-[![Aurora's Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/auroraleso)
-[![Aurora's Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/aurora.leso)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:37306B,100:167D9A&height=190&section=header&text=Aurora%20Leso&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Nuclear%20%26%20Computational%20Physicist&descAlignY=65&descSize=18" alt="Aurora Leso — Nuclear and Computational Physicist" />
 
-## About me
-Hello! I'm a Physicist, currently studying Phyisics (Master's degree, Fundamental Interactions) in Padua, and I plan to continue my studies with Medical Physics. 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-172554?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lesoaurora)
+[![Portfolio](https://img.shields.io/badge/Scientific_Portfolio-37306B?style=for-the-badge&logo=github&logoColor=white)](https://auroraleso.github.io/)
 
-Bachelor's degree in physics ✅ 
+</div>
 
-Master's degree in Physics, Fundamental Interactions ✅ 
+## Exploring matter, one interaction at a time.
 
-PhD Nuclear Physics (UniFe, LNL) (in progress) 
-<!--
-**auroraleso/auroraleso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a nuclear and computational physicist working at the intersection of radiation physics, numerical simulation and experimental science. My doctoral research at the University of Ferrara and INFN Legnaro National Laboratories focuses on radionuclide dosimetry and radiobiology, bridging microscopic energy deposition and biological response.
 
-Here are some ideas to get you started:
+## Research landscape
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Research area | Focus |
+| :--- | :--- |
+| **ISOLPHARM** | Silver-111, targeted radionuclide therapy and radiobiology |
+| **Monte Carlo & Geant4-DNA** | Track-structure simulations, cellular dosimetry and radiation transport |
+| **HISOL Next** | Radioisotope production and target optimization |
+| **Next chapter** | A new research direction is taking shape. More soon. |
 
-## My GitHub stats  
-<!--![visitors](https://shields-io-visitor-counter.herokuapp.com/badge?page=auroraleso&label=Visitors&labelColor=000000&logo=GitHub&logoColor=FFFFFF&color=1D70B8&style=for-the-badge)-->
-[![GitHub Streak](https://streak-stats.demolab.com/?user=auroraleso&theme=dark)](https://git.io/streak-stats)
+## Computational toolkit
 
-[![Aurora's GitHub stats](https://github-readme-stats.vercel.app/api?username=auroraleso&count_private=true&show_icons=true&theme=gotham)](https://github.com/anuraghazra/github-readme-stats)
+<div align="center">
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=auroraleso&theme=gotham)](https://github.com/anuraghazra/github-readme-stats)
+![C++](https://img.shields.io/badge/C%2B%2B-172554?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-37306B?style=flat-square&logo=python&logoColor=white)
+![Geant4](https://img.shields.io/badge/Geant4-167D9A?style=flat-square)
+![ROOT](https://img.shields.io/badge/ROOT-172554?style=flat-square)
+![MATLAB](https://img.shields.io/badge/MATLAB-37306B?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-167D9A?style=flat-square&logo=linux&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-172554?style=flat-square&logo=latex&logoColor=white)
 
+</div>
 
+## Selected work
+
+- [Scientific portfolio](https://github.com/auroraleso/scientific-portfolio)
+- [ISOLPHARM analysis](https://github.com/auroraleso/Isolpharm-Analysis)
+- [Spectroscopy laboratory](https://github.com/auroraleso/spectroscopy-lab)
+- [Master's thesis](https://github.com/auroraleso/Master_thesis)
+
+## Code & contributions
+
+<div align="center">
+
+[![GitHub streak](https://streak-stats.demolab.com/?user=auroraleso&theme=transparent&hide_border=true&ring=8B9CF5&fire=8B9CF5&currStreakLabel=8B9CF5)](https://github.com/auroraleso)
+
+[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=auroraleso&show_icons=true&theme=transparent&hide_border=true&title_color=8B9CF5&icon_color=8B9CF5)](https://github.com/auroraleso)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=auroraleso&layout=compact&theme=transparent&hide_border=true&title_color=8B9CF5)](https://github.com/auroraleso?tab=repositories)
+
+</div>
+
+<details>
+<summary><b>Academic journey</b></summary>
+
+- PhD in nuclear physics and technologies — University of Ferrara / INFN-LNL (in progress)
+- MSc in Physics, Fundamental Interactions — University of Padua
+- BSc in Physics — University of Padua
+
+</details>
+
+<div align="center">
+
+*From particle interactions to real-world impact.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:37306B,100:167D9A&height=90&section=footer" alt="" />
+
+</div>
