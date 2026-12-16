@@ -25,10 +25,13 @@
 
 ## Research activity
 
-[Explore my repositories →](https://github.com/auroraleso?tab=repositories) · [Live contribution activity →](https://github.com/auroraleso#contribution-activity)
+<div align="center">
+<a href="https://github.com/auroraleso?tab=repositories"><img src="./assets/repositories-tile.svg" width="48%" alt="Code and projects"/></a>
+<a href="https://github.com/auroraleso#contribution-activity"><img src="./assets/contributions-tile.svg" width="48%" alt="Live GitHub contribution activity"/></a>
+</div>
 
 <details>
-<summary>Academic journey</summary>
+<summary><b>Academic journey</b></summary>
 
 - PhD in nuclear physics and technologies — University of Ferrara / INFN-LNL (in progress)
 - MSc in Physics, Fundamental Interactions — University of Padua
