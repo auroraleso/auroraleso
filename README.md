@@ -6,9 +6,8 @@
 
 <a href="https://auroraleso.github.io/scientific-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-cta-dark.svg"/><img src="./assets/portfolio-cta.svg" width="760" alt="Visit my scientific portfolio website"/></picture></a>
 
-[Visit my website](https://auroraleso.github.io/scientific-portfolio/)
-
-[LinkedIn](https://www.linkedin.com/in/lesoaurora) · [Publications](https://scholar.google.com/scholar?q=%22Aurora+Leso%22)
+<a href="https://www.linkedin.com/in/lesoaurora"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-cta-dark.svg"/><img src="./assets/linkedin-cta.svg" width="760" alt="Connect on LinkedIn"/></picture></a>
+<a href="https://scholar.google.com/scholar?q=%22Aurora+Leso%22"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/publications-cta-dark.svg"/><img src="./assets/publications-cta.svg" width="760" alt="Explore my publications"/></picture></a>
 
 </div>
 
