@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:37306B,100:167D9A&height=190&section=header&text=Aurora%20Leso&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Nuclear%20%26%20Computational%20Physicist&descAlignY=65&descSize=18" alt="Aurora Leso — Nuclear and Computational Physicist" />
+<img src="./assets/research-banner.svg" width="100%" alt="Aurora Leso — Nuclear and Computational Physicist" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-172554?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lesoaurora)
 [![Portfolio](https://img.shields.io/badge/Scientific_Portfolio-37306B?style=for-the-badge&logo=github&logoColor=white)](https://auroraleso.github.io/)
@@ -9,7 +9,7 @@
 
 ## Exploring matter, one interaction at a time.
 
-I am a nuclear and computational physicist working at the intersection of radiation physics, numerical simulation and experimental science. My doctoral research at the University of Ferrara and INFN Legnaro National Laboratories focuses on radionuclide dosimetry and radiobiology, bridging microscopic energy deposition and biological response.
+Nuclear and computational physicist at the intersection of radiation physics, simulation and experimental science. Doctoral research at the University of Ferrara and INFN-LNL: radionuclide dosimetry, radiobiology and microscopic energy deposition.
 
 ## Research landscape
 
@@ -65,6 +65,6 @@ I am a nuclear and computational physicist working at the intersection of radiat
 
 *From particle interactions to real-world impact.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:37306B,100:167D9A&height=90&section=footer" alt="" />
+
 
 </div>
