@@ -4,7 +4,11 @@
 
 **Research Fellow · University of Padua**
 
-[LinkedIn](https://www.linkedin.com/in/lesoaurora) · [Research portfolio](https://github.com/auroraleso/scientific-portfolio) · [Publications](https://scholar.google.com/scholar?q=%22Aurora+Leso%22)
+<a href="https://auroraleso.github.io/scientific-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-cta-dark.svg"/><img src="./assets/portfolio-cta.svg" width="760" alt="Visit my scientific portfolio website"/></picture></a>
+
+[Visit my website](https://auroraleso.github.io/scientific-portfolio/)
+
+[LinkedIn](https://www.linkedin.com/in/lesoaurora) · [Publications](https://scholar.google.com/scholar?q=%22Aurora+Leso%22)
 
 </div>
 
