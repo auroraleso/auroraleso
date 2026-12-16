@@ -1,9 +1,25 @@
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-header-dark.svg"/><img src="./assets/editorial-header.svg" width="96%" alt="header"/></picture>
-<a href="https://auroraleso.github.io/scientific-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-website-dark.svg"/><img src="./assets/editorial-website.svg" width="96%" alt="website"/></picture></a>
-<a href="https://www.linkedin.com/in/lesoaurora"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-linkedin-dark.svg"/><img src="./assets/editorial-linkedin.svg" width="46%" alt="linkedin"/></picture></a>
-<a href="https://scholar.google.com/scholar?q=%22Aurora+Leso%22"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-publications-dark.svg"/><img src="./assets/editorial-publications.svg" width="46%" alt="publications"/></picture></a>
+
+<sub>NUCLEAR PHYSICS · COMPUTATIONAL SCIENCE</sub>
+
+# Aurora Leso.
+
+**Research Fellow · University of Padua**
+
+Nuclear & computational physicist
+
 </div>
+
+<table align="center">
+<tr>
+<td rowspan="2" width="50%" valign="middle"><a href="https://auroraleso.github.io/scientific-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-site-dark.svg"/><img src="./assets/bento-site.svg" width="360" alt="site"/></picture></a></td>
+<td width="50%"><a href="https://www.linkedin.com/in/lesoaurora"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-linkedin-dark.svg"/><img src="./assets/bento-linkedin.svg" width="360" alt="linkedin"/></picture></a></td>
+</tr>
+<tr><td><a href="https://scholar.google.com/scholar?q=%22Aurora+Leso%22"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-publications-dark.svg"/><img src="./assets/bento-publications.svg" width="360" alt="publications"/></picture></a></td></tr>
+</table>
+
+> **Currently exploring · Physics meets AI**  
+> Machine learning & nuclear research · Advanced target optimization
 
 ## Research focus
 
