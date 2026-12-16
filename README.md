@@ -1,24 +1,19 @@
 <div align="center">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-banner-dark.svg"/><img src="./assets/research-banner.svg" width="760" alt="Aurora Leso — Nuclear and computational physicist"/></picture>
-
-**Research Fellow · University of Padua**
-
-<a href="https://auroraleso.github.io/scientific-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-cta-dark.svg"/><img src="./assets/portfolio-cta.svg" width="760" alt="Visit my scientific portfolio website"/></picture></a>
-
-<a href="https://www.linkedin.com/in/lesoaurora"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-cta-dark.svg"/><img src="./assets/linkedin-cta.svg" width="760" alt="Connect on LinkedIn"/></picture></a>
-<a href="https://scholar.google.com/scholar?q=%22Aurora+Leso%22"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/publications-cta-dark.svg"/><img src="./assets/publications-cta.svg" width="760" alt="Explore my publications"/></picture></a>
-
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-header-dark.svg"/><img src="./assets/editorial-header.svg" width="96%" alt="header"/></picture>
+<a href="https://auroraleso.github.io/scientific-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-website-dark.svg"/><img src="./assets/editorial-website.svg" width="96%" alt="website"/></picture></a>
+<a href="https://www.linkedin.com/in/lesoaurora"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-linkedin-dark.svg"/><img src="./assets/editorial-linkedin.svg" width="46%" alt="linkedin"/></picture></a>
+<a href="https://scholar.google.com/scholar?q=%22Aurora+Leso%22"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-publications-dark.svg"/><img src="./assets/editorial-publications.svg" width="46%" alt="publications"/></picture></a>
 </div>
 
-## Inside my research
+## Research focus
 
 <div align="center">
-<a href="https://github.com/auroraleso/Isolpharm-Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/isolpharm-card-dark.svg"/><img src="./assets/isolpharm-card.svg" width="48%" alt="ISOLPHARM — Radionuclide therapy and radiobiology"/></picture></a>
-<a href="https://github.com/auroraleso/Master_thesis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/geant4-card-dark.svg"/><img src="./assets/geant4-card.svg" width="48%" alt="Geant4-DNA — Track structure and microdosimetry"/></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hisol-card-dark.svg"/><img src="./assets/hisol-card.svg" width="48%" alt="HISOL Next — Advanced targets and optimization"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/undisclosed-card-dark.svg"/><img src="./assets/undisclosed-card.svg" width="48%" alt="Beyond the visible — Undisclosed research project"/></picture>
+<a href="https://github.com/auroraleso/Isolpharm-Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-isolpharm-dark.svg"/><img src="./assets/editorial-isolpharm.svg" width="96%" alt="isolpharm"/></picture></a>
+<a href="https://github.com/auroraleso/Master_thesis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-geant4-dark.svg"/><img src="./assets/editorial-geant4.svg" width="96%" alt="geant4"/></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hisol-dark.svg"/><img src="./assets/editorial-hisol.svg" width="96%" alt="hisol"/></picture>
 </div>
+
+*More science in the making...*
 
 ## Tools of discovery
 
@@ -39,10 +34,7 @@
 </div>
 
 
-<div align="center">
-<a href="https://github.com/auroraleso?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repositories-tile-dark.svg"/><img src="./assets/repositories-tile.svg" width="48%" alt="Code and projects"/></picture></a>
-<a href="https://github.com/auroraleso#contribution-activity"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-tile-dark.svg"/><img src="./assets/contributions-tile.svg" width="48%" alt="Live GitHub contribution activity"/></picture></a>
-</div>
+
 
 ## Academic journey
 
