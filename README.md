@@ -3,7 +3,7 @@
 <img src="./assets/research-banner.svg" width="100%" alt="Aurora Leso — Nuclear and Computational Physicist" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-172554?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lesoaurora)
-[![Portfolio](https://img.shields.io/badge/Scientific_Portfolio-37306B?style=for-the-badge&logo=github&logoColor=white)](https://auroraleso.github.io/)
+[![Portfolio](https://img.shields.io/badge/Scientific_Portfolio-37306B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/auroraleso/scientific-portfolio)
 
 </div>
 
