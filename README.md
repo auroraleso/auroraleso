@@ -26,7 +26,7 @@ Nuclear & computational physicist
 ## Research focus
 
 <div align="center">
-<a href="https://github.com/auroraleso/Isolpharm-Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-isolpharm-dark.svg"/><img src="./assets/editorial-isolpharm.svg" width="96%" alt="isolpharm"/></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-isolpharm-dark.svg"/><img src="./assets/editorial-isolpharm.svg" width="96%" alt="Dosimetry and radiobiology in targeted radionuclide therapy"/></picture>
 <a href="https://github.com/auroraleso/Master_thesis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-geant4-dark.svg"/><img src="./assets/editorial-geant4.svg" width="96%" alt="geant4"/></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hisol-dark.svg"/><img src="./assets/editorial-hisol.svg" width="96%" alt="hisol"/></picture>
 </div>
