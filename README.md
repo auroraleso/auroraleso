@@ -31,7 +31,7 @@ Nuclear & computational physicist
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hisol-dark.svg"/><img src="./assets/editorial-hisol.svg" width="96%" alt="hisol"/></picture>
 </div>
 
-*More science in the making...*
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/meow-secret-dark.svg"/><img src="./assets/meow-secret.svg" width="96%" alt="More science in the making. Even the cat signed an NDA."/></picture>
 
 ## Science at a glance
 
@@ -91,14 +91,14 @@ University of Padua — [Master's thesis and computational research](https://git
 
 </details>
 <details>
-<summary><b>PhD · Nuclear physics and technologies</b></summary>
+<summary><b>PhD · Nuclear physics and technologies (2023–2026; defense pending)</b></summary>
 
 University of Ferrara / INFN-LNL — doctoral research on radionuclide dosimetry, radiobiology and Monte Carlo simulations. Degree pending defense.
 
 </details>
 
 <details>
-<summary><b>Current · Research Fellow</b></summary>
+<summary><b>Research Fellow · Nov 2026–present</b></summary>
 
 University of Padua — Department of Physics and Astronomy, since November 2026.
 
@@ -113,8 +113,6 @@ University of Padua — Department of Physics and Astronomy, since November 2026
 
 ---
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/meow-review-dark.svg"/><img src="./assets/meow-review.svg" width="96%" alt="meow-review"/></picture>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/meow-box-dark.svg"/><img src="./assets/meow-box.svg" width="96%" alt="Quantum cat lab mystery box"/></picture>
 
 <details>
@@ -124,4 +122,3 @@ University of Padua — Department of Physics and Astronomy, since November 2026
 
 </details>
 
-<sub>More science in the making. Even the cat signed an NDA.</sub>
